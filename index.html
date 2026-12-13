@@ -100,6 +100,14 @@
   .gallery figure{margin:0;border-radius:var(--radius);overflow:hidden;background:var(--cream)}
   .gallery a{display:block;color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
   .gallery figcaption{font-size:13px;color:var(--muted);padding:9px 12px;font-weight:600}
+  .gallery a .sms-cap{
+    font-size:16px;font-weight:800;color:#DC2626;letter-spacing:-0.02em;
+    animation:smsBlink 1.2s ease-in-out infinite;
+  }
+  @keyframes smsBlink{
+    0%,100%{opacity:1;transform:scale(1)}
+    50%{opacity:.35;transform:scale(1.02)}
+  }
 
   /* 사은품 */
   .gift{background:var(--accent-soft);border-radius:var(--radius);padding:24px 22px}
@@ -121,19 +129,19 @@
   /* 하단 고정 전화 */
   .sticky{
     position:fixed;left:0;right:0;bottom:0;z-index:40;
-    padding:10px 16px calc(10px + env(safe-area-inset-bottom));
+    padding:6px 16px calc(6px + env(safe-area-inset-bottom));
     background:rgba(255,255,255,.94);border-top:1px solid var(--line);
     backdrop-filter:saturate(180%) blur(8px);
   }
   .sticky .inner{max-width:480px;margin:0 auto}
   .sticky a{
-    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;
-    padding:12px 16px;border-radius:12px;background:var(--accent);color:#fff;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;
+    padding:7px 16px;border-radius:12px;background:var(--accent);color:#fff;
     text-decoration:none;letter-spacing:-0.01em;
   }
-  .sticky a .line1{display:flex;align-items:center;justify-content:center;gap:9px;font-size:17px;font-weight:500}
-  .sticky a span.num{font-size:28px;font-weight:800;letter-spacing:0}
-  .sticky a .line2{font-size:14.5px;font-weight:600;color:#FFD666;letter-spacing:0}
+  .sticky a .line1{display:flex;align-items:center;justify-content:center;gap:9px;font-size:17px;font-weight:500;line-height:1.15}
+  .sticky a span.num{font-size:28px;font-weight:800;letter-spacing:0;line-height:1.15}
+  .sticky a .line2{font-size:14.5px;font-weight:600;color:#FFD666;letter-spacing:0;line-height:1.15;margin-top:-1px}
 </style>
 </head>
 <body>
@@ -216,7 +224,7 @@
       <figure><img src="img/05.jpg" alt="42평 주방" loading="lazy"><figcaption>42평 주방</figcaption></figure>
       <figure><img src="img/06.jpg" alt="안방 드레스룸" loading="lazy"><figcaption>안방 드레스룸</figcaption></figure>
       <figure><img src="img/07.jpg" alt="아이방과 서재" loading="lazy"><figcaption>아이방 · 서재</figcaption></figure>
-      <figure><a href="sms:01036369621?body=%ED%95%99%EC%82%B0%20%ED%95%9C%EC%8B%A0%EB%8D%94%ED%9C%B4%20%EC%A0%84%EC%84%B8%20%EB%B0%A9%EB%AC%B8%20%EC%98%88%EC%95%BD%20%EB%AC%B8%EC%9D%98%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4." aria-label="사진 누르면 바로 문자전송 됩니다 - 문자로 방문 예약 문의하기"><img src="img/08b.jpg?v=2" alt="방문 예약 안내" loading="lazy"><figcaption>사진 누르면 바로 문자전송 됩니다</figcaption></a></figure>
+      <figure><a href="sms:01036369621?body=%ED%95%99%EC%82%B0%20%ED%95%9C%EC%8B%A0%EB%8D%94%ED%9C%B4%20%EC%A0%84%EC%84%B8%20%EB%B0%A9%EB%AC%B8%20%EC%98%88%EC%95%BD%20%EB%AC%B8%EC%9D%98%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4." aria-label="사진 누르면 바로 문자전송 됩니다 - 문자로 방문 예약 문의하기"><img src="img/08b.jpg?v=2" alt="방문 예약 안내" loading="lazy"><figcaption class="sms-cap">사진 누르면 바로 문자전송 됩니다</figcaption></a></figure>
     </div>
   </section>
 
